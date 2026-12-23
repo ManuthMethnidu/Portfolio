@@ -1,0 +1,104 @@
+# Manuth Methnidu — Complete Developer Context
+
+> Student and full-stack developer based in Sri Lanka, focused on local-first software, interactive EdTech tooling, and modern UI engineering.
+
+## Profile
+
+- **Name**: Manuth Methnidu
+- **Location**: Sri Lanka
+- **Role**: Student, Builder & Full-Stack Developer
+- **Status**: Currently studying for G.C.E. Advanced Level (A/L) examinations in Sri Lanka while building open-source apps, web platforms, and student tools.
+- **Website**: https://methnidu.dpdns.org/
+- **Email**: methnidumanuth@gmail.com
+- **WhatsApp**: https://wa.me/94714212210 (+94 71 421 2210)
+- **Socials**:
+  - GitHub: https://github.com/ManuthMethnidu
+  - LinkedIn: https://www.linkedin.com/in/manuthmethnidu
+  - YouTube: https://www.youtube.com/@EnterAltBreak
+  - Instagram: https://instagram.com/enter_alt_break/
+  - Guns.lol: https://guns.lol/EnterAltBreak
+
+## Core Skills & Stack
+
+TypeScript, React 19, Next.js, Vite, Tailwind CSS, Node.js, Express, PostgreSQL, Supabase, Prisma, Capacitor, PWA / Local-First storage (IndexedDB), Web Audio DSP, TensorFlow.js (WebGL), Motion, and Lenis.
+
+## Selected Projects
+
+### 1. OpenWalley (2026)
+- **Category**: Apps / Local-First Personal Finance
+- **Role**: Design & Full-Stack
+- **Live URL**: https://openwalley.mteck.tech/
+- **Repository**: https://github.com/ManuthMethnidu/OpenWalley
+- **Stack**: JavaScript, PWA, Capacitor (Android & iOS), Neon/PostgreSQL optional sync
+- **Summary**: Open-source, local-first personal finance app for web, Android, and iOS. Users start with a cash balance or import CSV records, track income, expenses, and transfers offline without creating an account, keep receipt photos locally on-device, and optionally enable cross-device sync.
+
+### 2. Echoes (2026)
+- **Category**: Apps / Audio Streaming
+- **Role**: Full-Stack & Audio DSP
+- **Live URL**: https://echoes.mteck.tech/
+- **Repository**: https://github.com/ManuthMethnidu/Echoes
+- **Stack**: JavaScript, Web Audio API, PWA, Offline-First
+- **Summary**: Clean, ad-free, open-source music streaming player featuring a 32-band Web Audio DSP, 16-band AutoEQ, real-time cross-device playback sync/handoff, synced lyrics, visualizer, and offline playback with zero subscription fees.
+
+### 3. Verity (2026)
+- **Category**: Apps / Biometrics & Education
+- **Role**: Full-Stack & Biometrics
+- **Live URL**: https://verity.akainplayz.site/dashboard
+- **Repository**: https://github.com/ManuthMethnidu/Verity
+- **Stack**: React 19, Vite, Express, Prisma, Supabase PostgreSQL, TensorFlow.js (WebGL), Tailwind CSS
+- **Summary**: Privacy-first, offline-resilient classroom face-recognition attendance system. Performs client-side face detection and head pose estimation for 3-angle enrollment, compares 128-D descriptors via WebGL 2D tensor matching in under 15ms on mobile hardware, caches rosters and offline attendance queues in IndexedDB, and supports institutional multi-tenancy.
+
+### 4. DFD Master (2026)
+- **Category**: EdTech / Simulator
+- **Role**: Design & Development
+- **Live URL**: https://dfd.methnidu.dpdns.org/
+- **Repository**: https://github.com/ManuthMethnidu/DFD-Master
+- **Stack**: TypeScript, React Flow, Tailwind CSS
+- **Summary**: Interactive Data Flow Diagram (DFD) simulator designed for the Sri Lankan A/L ICT syllabus. Features drag-and-drop Context Diagram, Level 1, and Level 2 DFD building, dynamic real-time scoring with difficulty multipliers and hint penalties, and hundreds of practice scenarios including past papers.
+
+### 5. A/L ICT MCQ Platform (Waitlist) (2026)
+- **Category**: EdTech / Exam Practice
+- **Role**: Product & Engineering
+- **Live URL**: https://waitlist.methnidu.dpdns.org/
+- **Stack**: Web, Google Verification
+- **Summary**: Committed waitlist for a fast, ad-free MCQ practice platform targeting Sri Lankan G.C.E. A/L ICT students (2027 & 2028 batches), featuring a 20-second interactive prototype preview before verified Google early-access signup and a 200–250 student launch milestone.
+
+### 6. Nexa E-Sports (2026)
+- **Category**: Web / Competitive Gaming
+- **Role**: Design & Development
+- **Live URL**: https://n3xa.netlify.app/
+- **Stack**: Frontend Web, UI/UX
+- **Summary**: Competitive gaming platform for Sri Lankan esports players to discover and join tournaments, build teams, and climb leaderboards across titles like Valorant, Counter-Strike 2, and Free Fire.
+
+### 7. Maths Carnival (2026)
+- **Category**: EdTech / Interactive Web
+- **Role**: Design & Development
+- **Live URL**: https://maths.methnidu.dpdns.org/
+- **Stack**: Frontend Web, Interactive UI
+- **Summary**: Interactive carnival-themed mathematics experience designed to turn problem-solving into an engaging browser-based activity.
+
+### 8. Personal Portfolio (2026)
+- **Category**: Web / Personal Site
+- **Role**: Design & Engineering
+- **Live URL**: https://methnidu.dpdns.org/
+- **Repository**: https://github.com/ManuthMethnidu/Portfolio
+- **Stack**: React 19, TypeScript, Vite 6, Tailwind CSS v4, Motion, Lenis, Zustand
+- **Summary**: Single-page editorial developer portfolio featuring a non-blocking animated greeting loader, optimized WebP assets, scroll-velocity marquee, desktop custom cursor with project previews, category filter tabs, accessible About dialog, JSON-LD structured data, robots.txt for search and AI crawlers, llms.txt, static portfolio.json API, and a zero-dependency Node.js stdio MCP server.
+
+## Worked On / Collaborations
+
+### Echora (2026)
+- **Category**: Web / Streaming Interface
+- **Role**: Worked On · Frontend & Streaming
+- **Live URL**: https://echora.mteck.tech/
+- **Repository**: https://github.com/ManuthMethnidu/Echora
+- **Stack**: React 18, TypeScript, Vite, Tailwind CSS, HLS.js
+- **Summary**: Next-generation cinema, series, anime, manga reader, live sports, and radio streaming web interface.
+
+## MCP Integration
+
+This repository ships a zero-dependency stdio MCP server at `mcp/server.mjs` that exposes Manuth Methnidu's portfolio data from `public/portfolio.json` to MCP clients (such as Claude Desktop, Cursor, or Antigravity).
+
+- Tools: `get_profile`, `list_projects`, `get_project`, `search_projects`
+- Resources: `portfolio://profile`, `portfolio://projects`, `portfolio://llms`
+- Discovery manifest: https://methnidu.dpdns.org/.well-known/mcp.json

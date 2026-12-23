@@ -2,33 +2,254 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manuth Methnidu • Student &amp; Developer</title>
-    <meta name="description" content="Helping friends and building things that might be cool or not.">
-    <meta property="og:title" content="Manuth Methnidu • Student &amp; Developer">
-    <meta property="og:description" content="Helping friends and building things that might be cool or not.">
-    <meta property="og:site_name" content="Manuth Methnidu">
-    <meta property="og:locale" content="en">
-    <meta property="og:type" content="website"> 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Manuth Methnidu • Student &amp; Developer">
-    <meta name="twitter:description" content="Helping friends and building things that might be cool or not.">
-    <meta name="author" content="Manuth Methnidu">
-    <meta name="keywords" content="Manuth Methnidu, Portfolio, Developer, Student, Web Development">
-    <link rel="canonical" href="https://methnidu.dpdns.org/">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manuth Methnidu — Student &amp; Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Manuth Methnidu, a student and full-stack developer in Sri Lanka building local-first apps, interactive EdTech tools, and modern web platforms."
+    />
+    <meta
+      name="keywords"
+      content="Manuth Methnidu, developer portfolio, Sri Lanka developer, OpenWalley, Echoes, Verity, DFD Master, Echora, A/L ICT, full-stack developer"
+    />
+    <meta name="author" content="Manuth Methnidu" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="theme-color" content="#1C1D20" />
+    <link rel="canonical" href="https://methnidu.dpdns.org/" />
+
+    <!-- Icons & PWA -->
     <link rel="icon" href="/favicon.ico" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Preload Hero LCP Asset -->
+    <link rel="preload" as="image" href="/pic.webp" type="image/webp" fetchpriority="high" />
+
+    <!-- LLM & Agent Discovery -->
+    <link rel="alternate" type="text/plain" title="LLM Context (llms.txt)" href="https://methnidu.dpdns.org/llms.txt" />
+    <link rel="alternate" type="application/json" title="Portfolio JSON API" href="https://methnidu.dpdns.org/portfolio.json" />
+    <link rel="mcp" href="https://methnidu.dpdns.org/.well-known/mcp.json" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://methnidu.dpdns.org/" />
+    <meta property="og:site_name" content="Manuth Methnidu" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Manuth Methnidu — Student &amp; Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="Building local-first apps, interactive EdTech tools, and modern web platforms from Sri Lanka."
+    />
+    <meta property="og:image" content="https://methnidu.dpdns.org/og-image.png" />
+    <meta property="og:image:secure_url" content="https://methnidu.dpdns.org/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Manuth Methnidu — Student and Developer portfolio banner" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://methnidu.dpdns.org/" />
+    <meta name="twitter:title" content="Manuth Methnidu — Student &amp; Full-Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Building local-first apps, interactive EdTech tools, and modern web platforms from Sri Lanka."
+    />
+    <meta name="twitter:image" content="https://methnidu.dpdns.org/og-image.png" />
+    <meta name="twitter:image:alt" content="Manuth Methnidu — Student and Developer portfolio banner" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://methnidu.dpdns.org/#person",
+            "name": "Manuth Methnidu",
+            "url": "https://methnidu.dpdns.org/",
+            "image": "https://methnidu.dpdns.org/og-image.png",
+            "email": "mailto:methnidumanuth@gmail.com",
+            "jobTitle": "Student & Full-Stack Developer",
+            "description": "Student and full-stack developer in Sri Lanka building local-first apps, interactive EdTech tools, and modern web platforms.",
+            "homeLocation": {
+              "@type": "Place",
+              "name": "Sri Lanka"
+            },
+            "knowsAbout": [
+              "TypeScript",
+              "React",
+              "Next.js",
+              "Tailwind CSS",
+              "Progressive Web Apps",
+              "Local-First Software",
+              "EdTech",
+              "Web Audio DSP",
+              "TensorFlow.js"
+            ],
+            "sameAs": [
+              "https://github.com/ManuthMethnidu",
+              "https://www.linkedin.com/in/manuthmethnidu",
+              "https://www.youtube.com/@EnterAltBreak",
+              "https://instagram.com/enter_alt_break/",
+              "https://guns.lol/EnterAltBreak"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://methnidu.dpdns.org/#website",
+            "url": "https://methnidu.dpdns.org/",
+            "name": "Manuth Methnidu Portfolio",
+            "description": "Developer portfolio showcasing OpenWalley, Echoes, Verity, DFD Master, A/L ICT MCQ Platform, Nexa E-Sports, Maths Carnival, and Echora.",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://methnidu.dpdns.org/#person"
+            }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://methnidu.dpdns.org/#projects",
+            "name": "Selected Work & Worked On Projects",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "OpenWalley",
+                  "applicationCategory": "FinanceApplication",
+                  "operatingSystem": "Web, Android, iOS",
+                  "url": "https://openwalley.mteck.tech/",
+                  "codeRepository": "https://github.com/ManuthMethnidu/OpenWalley",
+                  "description": "Local-first personal finance app for web, Android, and iOS with offline ledger tracking, CSV import, and optional sync."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Echoes",
+                  "applicationCategory": "MultimediaApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://echoes.mteck.tech/",
+                  "codeRepository": "https://github.com/ManuthMethnidu/Echoes",
+                  "description": "Clean, ad-free open-source music streaming player featuring 32-band Web Audio DSP, AutoEQ, lyrics, and cross-device sync."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Verity",
+                  "applicationCategory": "EducationalApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://verity.akainplayz.site/dashboard",
+                  "codeRepository": "https://github.com/ManuthMethnidu/Verity",
+                  "description": "Privacy-first, offline-resilient classroom face-recognition attendance system using 3-angle enrollment and WebGL tensor matching."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "DFD Master",
+                  "applicationCategory": "EducationalApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://dfd.methnidu.dpdns.org/",
+                  "codeRepository": "https://github.com/ManuthMethnidu/DFD-Master",
+                  "description": "Interactive Context Diagram, Level 1, and Level 2 Data Flow Diagram simulator with dynamic scoring for Sri Lankan A/L ICT."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "A/L ICT MCQ Platform",
+                  "url": "https://waitlist.methnidu.dpdns.org/",
+                  "description": "Fast, ad-free MCQ practice waitlist for Sri Lankan G.C.E. A/L ICT students with a 20s prototype preview and Google verification."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "Nexa E-Sports",
+                  "url": "https://n3xa.netlify.app/",
+                  "description": "Competitive gaming platform for Sri Lankan esports players to discover tournaments, build rosters, and climb leaderboards."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "Maths Carnival",
+                  "url": "https://maths.methnidu.dpdns.org/",
+                  "description": "Interactive carnival-themed mathematics experience designed to turn problem-solving into an engaging browser activity."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "Personal Portfolio",
+                  "url": "https://methnidu.dpdns.org/",
+                  "codeRepository": "https://github.com/ManuthMethnidu/Portfolio",
+                  "description": "Personal developer portfolio built with React 19, Vite, Motion, Lenis, SEO structured data, llms.txt, and MCP support."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "Echora",
+                  "applicationCategory": "EntertainmentApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://echora.mteck.tech/",
+                  "codeRepository": "https://github.com/ManuthMethnidu/Echora",
+                  "description": "Next-generation cinema, series, anime, manga reader, live sports, and radio streaming web interface."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root">
-      <div style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background-color: #141516; color: white;">
-        <div style="font-size: 2.25rem; font-weight: 500; display: flex; align-items: center; height: 4rem; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;">
-          <span style="width: 0.75rem; height: 0.75rem; border-radius: 9999px; background-color: white; margin-right: 1rem;"></span>
-          <span>Hello</span>
-          <span style="width: 0.75rem; height: 0.75rem; border-radius: 9999px; background-color: white; margin-left: 1rem;"></span>
-        </div>
+      <div style="position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background-color: #141516; color: white; font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;">
+        <p style="font-size: 2rem; font-weight: 500; margin: 0;">Manuth Methnidu</p>
       </div>
     </div>
+    <noscript>
+      <main style="max-width: 720px; margin: 2rem auto; padding: 1.5rem; font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.6;">
+        <h1>Manuth Methnidu — Student &amp; Full-Stack Developer</h1>
+        <p>Student and full-stack developer in Sri Lanka building local-first apps, interactive EdTech tools, and modern web platforms.</p>
+        <h2>Selected Work</h2>
+        <ul>
+          <li><a href="https://openwalley.mteck.tech/">OpenWalley</a> — Local-first personal finance app (<a href="https://github.com/ManuthMethnidu/OpenWalley">GitHub</a>)</li>
+          <li><a href="https://echoes.mteck.tech/">Echoes</a> — Clean, ad-free music player with 32-band DSP (<a href="https://github.com/ManuthMethnidu/Echoes">GitHub</a>)</li>
+          <li><a href="https://verity.akainplayz.site/dashboard">Verity</a> — Classroom face-recognition attendance system (<a href="https://github.com/ManuthMethnidu/Verity">GitHub</a>)</li>
+          <li><a href="https://dfd.methnidu.dpdns.org/">DFD Master</a> — Interactive A/L ICT DFD simulator (<a href="https://github.com/ManuthMethnidu/DFD-Master">GitHub</a>)</li>
+          <li><a href="https://waitlist.methnidu.dpdns.org/">A/L ICT MCQ Platform</a> — Waitlist &amp; 20s prototype preview</li>
+          <li><a href="https://n3xa.netlify.app/">Nexa E-Sports</a> — Sri Lankan competitive gaming platform</li>
+          <li><a href="https://maths.methnidu.dpdns.org/">Maths Carnival</a> — Interactive mathematics experience</li>
+          <li><a href="https://methnidu.dpdns.org/">Personal Portfolio</a> (<a href="https://github.com/ManuthMethnidu/Portfolio">GitHub</a>)</li>
+        </ul>
+        <h2>Worked On</h2>
+        <ul>
+          <li><a href="https://echora.mteck.tech/">Echora</a> — Cinema, series, anime, manga, live sports &amp; radio streaming platform (<a href="https://github.com/ManuthMethnidu/Echora">GitHub</a>)</li>
+        </ul>
+        <p>Machine-readable context: <a href="/llms.txt">llms.txt</a> · <a href="/portfolio.json">portfolio.json</a> · <a href="/.well-known/mcp.json">mcp.json</a></p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-

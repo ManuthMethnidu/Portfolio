@@ -1,0 +1,56 @@
+{
+  "name": "manuth-methnidu-portfolio",
+  "version": "1.0.0",
+  "description": "Model Context Protocol metadata and static data endpoints for Manuth Methnidu's developer portfolio.",
+  "homepage": "https://methnidu.dpdns.org/",
+  "repository": "https://github.com/ManuthMethnidu/Portfolio",
+  "protocolVersion": "2024-11-05",
+  "transports": {
+    "stdio": {
+      "command": "node",
+      "args": ["mcp/server.mjs"],
+      "notes": "Zero-dependency local MCP server included in the repository."
+    }
+  },
+  "staticEndpoints": {
+    "portfolioJson": "https://methnidu.dpdns.org/portfolio.json",
+    "llmsTxt": "https://methnidu.dpdns.org/llms.txt",
+    "llmsFullTxt": "https://methnidu.dpdns.org/llms-full.txt",
+    "sitemapXml": "https://methnidu.dpdns.org/sitemap.xml"
+  },
+  "tools": [
+    {
+      "name": "get_profile",
+      "description": "Return Manuth Methnidu's developer profile, bio, location, stack, and social links."
+    },
+    {
+      "name": "list_projects",
+      "description": "List portfolio projects with optional filtering by section (selected, worked) or category (apps, edtech, web)."
+    },
+    {
+      "name": "get_project",
+      "description": "Retrieve detailed metadata for a single project by id or title."
+    },
+    {
+      "name": "search_projects",
+      "description": "Search projects across title, description, role, and tags."
+    }
+  ],
+  "resources": [
+    {
+      "uri": "portfolio://profile",
+      "mimeType": "application/json",
+      "description": "Structured developer profile JSON."
+    },
+    {
+      "uri": "portfolio://projects",
+      "mimeType": "application/json",
+      "description": "Complete list of selected and worked-on projects."
+    },
+    {
+      "uri": "portfolio://llms",
+      "mimeType": "text/markdown",
+      "description": "Concise llms.txt summary document."
+    }
+  ]
+}

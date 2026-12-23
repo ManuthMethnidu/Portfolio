@@ -1,0 +1,157 @@
+{
+  "$schema": "https://methnidu.dpdns.org/schemas/portfolio-v1.json",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23",
+  "profile": {
+    "name": "Manuth Methnidu",
+    "role": "Student, Builder & Full-Stack Developer",
+    "location": "Sri Lanka",
+    "url": "https://methnidu.dpdns.org/",
+    "email": "methnidumanuth@gmail.com",
+    "phone": "+94 71 421 2210",
+    "whatsapp": "https://wa.me/94714212210",
+    "bio": "I am a student currently doing my A/Ls in Sri Lanka. Combining a passion for design, code, and interaction, I build local-first apps, interactive learning tools, and sleek web experiences.",
+    "ogImage": "https://methnidu.dpdns.org/og-image.png",
+    "stack": [
+      "TypeScript",
+      "React 19",
+      "Next.js",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "PostgreSQL / Supabase",
+      "PWA / Local-First",
+      "TensorFlow.js",
+      "Motion / Lenis"
+    ],
+    "socials": [
+      { "label": "GitHub", "href": "https://github.com/ManuthMethnidu" },
+      { "label": "LinkedIn", "href": "https://www.linkedin.com/in/manuthmethnidu" },
+      { "label": "YouTube", "href": "https://www.youtube.com/@EnterAltBreak" },
+      { "label": "Instagram", "href": "https://instagram.com/enter_alt_break/" },
+      { "label": "Guns.lol", "href": "https://guns.lol/EnterAltBreak" }
+    ]
+  },
+  "projects": [
+    {
+      "id": "openwalley",
+      "title": "OpenWalley",
+      "section": "selected",
+      "category": "apps",
+      "role": "Design & Full-Stack",
+      "year": "2026",
+      "description": "Local-first personal finance app for web, Android, and iOS with offline ledger tracking, CSV import, and optional sync.",
+      "tags": ["PWA", "Capacitor", "Local-First"],
+      "url": "https://openwalley.mteck.tech/",
+      "github": "https://github.com/ManuthMethnidu/OpenWalley",
+      "image": "https://methnidu.dpdns.org/projects/openwalley.webp"
+    },
+    {
+      "id": "echoes",
+      "title": "Echoes",
+      "section": "selected",
+      "category": "apps",
+      "role": "Full-Stack & Audio DSP",
+      "year": "2026",
+      "description": "Clean, ad-free open-source music streaming player featuring 32-band Web Audio DSP, AutoEQ, lyrics, and cross-device sync.",
+      "tags": ["Web Audio", "PWA", "Offline-First"],
+      "url": "https://echoes.mteck.tech/",
+      "github": "https://github.com/ManuthMethnidu/Echoes",
+      "image": "https://methnidu.dpdns.org/projects/echoes.webp"
+    },
+    {
+      "id": "verity",
+      "title": "Verity",
+      "section": "selected",
+      "category": "apps",
+      "role": "Full-Stack & Biometrics",
+      "year": "2026",
+      "description": "Privacy-first, offline-resilient classroom face-recognition attendance system using 3-angle enrollment and WebGL tensor matching.",
+      "tags": ["TensorFlow.js", "React", "Supabase"],
+      "url": "https://verity.akainplayz.site/dashboard",
+      "github": "https://github.com/ManuthMethnidu/Verity",
+      "image": "https://methnidu.dpdns.org/projects/verity.webp"
+    },
+    {
+      "id": "dfd-master",
+      "title": "DFD Master",
+      "section": "selected",
+      "category": "edtech",
+      "role": "Design & Development",
+      "year": "2026",
+      "description": "Interactive Context Diagram, Level 1, and Level 2 Data Flow Diagram simulator with dynamic scoring for Sri Lankan A/L ICT.",
+      "tags": ["TypeScript", "React Flow", "EdTech"],
+      "url": "https://dfd.methnidu.dpdns.org/",
+      "github": "https://github.com/ManuthMethnidu/DFD-Master",
+      "image": "https://methnidu.dpdns.org/projects/dfd.webp"
+    },
+    {
+      "id": "al-ict-waitlist",
+      "title": "A/L ICT MCQ Platform",
+      "section": "selected",
+      "category": "edtech",
+      "role": "Product & Engineering",
+      "year": "2026",
+      "description": "Fast, ad-free MCQ practice waitlist for Sri Lankan G.C.E. A/L ICT students with a 20s prototype preview and Google verification.",
+      "tags": ["EdTech", "Waitlist", "A/L ICT"],
+      "url": "https://waitlist.methnidu.dpdns.org/",
+      "image": "https://methnidu.dpdns.org/projects/waitlist.webp"
+    },
+    {
+      "id": "nexa",
+      "title": "Nexa E-Sports",
+      "section": "selected",
+      "category": "web",
+      "role": "Design & Development",
+      "year": "2026",
+      "description": "Competitive gaming platform for Sri Lankan esports players to discover tournaments, build rosters, and climb leaderboards.",
+      "tags": ["Esports", "Frontend", "UI/UX"],
+      "url": "https://n3xa.netlify.app/",
+      "image": "https://methnidu.dpdns.org/projects/nexa.webp"
+    },
+    {
+      "id": "maths-carnival",
+      "title": "Maths Carnival",
+      "section": "selected",
+      "category": "edtech",
+      "role": "Design & Development",
+      "year": "2026",
+      "description": "Interactive carnival-themed mathematics experience designed to turn problem-solving into an engaging browser activity.",
+      "tags": ["Interactive", "EdTech", "Web"],
+      "url": "https://maths.methnidu.dpdns.org/",
+      "image": "https://methnidu.dpdns.org/projects/maths.webp"
+    },
+    {
+      "id": "portfolio",
+      "title": "Personal Portfolio",
+      "section": "selected",
+      "category": "web",
+      "role": "Design & Engineering",
+      "year": "2026",
+      "description": "Fast editorial portfolio built with React 19, Vite, Motion, Lenis, SEO structured data, llms.txt, and MCP support.",
+      "tags": ["React 19", "SEO / LLM", "MCP"],
+      "url": "https://methnidu.dpdns.org/",
+      "github": "https://github.com/ManuthMethnidu/Portfolio",
+      "image": "https://methnidu.dpdns.org/projects/portfolio.webp"
+    },
+    {
+      "id": "echora",
+      "title": "Echora",
+      "section": "worked",
+      "category": "web",
+      "role": "Worked On · Frontend & Streaming",
+      "year": "2026",
+      "description": "Next-generation cinema, series, anime, manga reader, live sports, and radio streaming web interface built with React, Tailwind, and HLS.js.",
+      "tags": ["React", "Tailwind CSS", "HLS.js"],
+      "url": "https://echora.mteck.tech/",
+      "github": "https://github.com/ManuthMethnidu/Echora",
+      "image": "https://methnidu.dpdns.org/projects/echora.webp"
+    }
+  ],
+  "links": {
+    "llms": "https://methnidu.dpdns.org/llms.txt",
+    "llmsFull": "https://methnidu.dpdns.org/llms-full.txt",
+    "mcpDiscovery": "https://methnidu.dpdns.org/.well-known/mcp.json",
+    "sitemap": "https://methnidu.dpdns.org/sitemap.xml"
+  }
+}

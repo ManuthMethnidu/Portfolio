@@ -1,4 +1,42 @@
+# robots.txt for https://methnidu.dpdns.org/
+# Search engines and AI/LLM crawlers are explicitly welcomed.
+
 User-agent: *
 Allow: /
 
+# OpenAI crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic crawlers
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity & other AI search crawlers
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap & LLM context
 Sitemap: https://methnidu.dpdns.org/sitemap.xml
+# LLMs: https://methnidu.dpdns.org/llms.txt
+# Full LLM Context: https://methnidu.dpdns.org/llms-full.txt
+# JSON API: https://methnidu.dpdns.org/portfolio.json
+# MCP Discovery: https://methnidu.dpdns.org/.well-known/mcp.json

@@ -1,76 +1,49 @@
-# Manuth Methnidu's Developer Portfolio 🚀
+# Manuth Methnidu — Developer Portfolio
 
-> A sleek, high-performance, animated developer portfolio website.
+Fast, responsive developer portfolio for [Manuth Methnidu](https://methnidu.dpdns.org/), built with **React 19**, **TypeScript**, **Vite 6**, **Tailwind CSS v4**, **Motion**, **Lenis**, and **Zustand**.
 
-If you find this repository helpful or use it as inspiration, **please consider dropping a ⭐️ on GitHub!**
+## Features
 
-## 📖 Project Description
+- **Editorial Motion & Smooth Scroll**: Non-blocking session-aware greeting loader, scroll-velocity marquee, shared-layout category filters (`All`, `Apps`, `EdTech`, `Web`), magnetic buttons, and a spring-driven desktop project preview cursor.
+- **Full Project Showcase**:
+  - **Selected Work**: OpenWalley, Echoes, Verity, DFD Master, A/L ICT MCQ Platform, Nexa E-Sports, Maths Carnival, and Personal Portfolio.
+  - **Worked On**: Echora (cinema, series, anime, manga, live sports & radio streaming platform).
+- **Accessible & Fast**: Optimized WebP assets, single semantic `<h1>`, keyboard-friendly About dialog and mobile menu, skip link, and `prefers-reduced-motion` support across CSS and Motion.
+- **SEO, LLM & MCP Ready**:
+  - Complete Open Graph, Twitter Card, canonical URL, `noscript` fallback, and JSON-LD `@graph` (`Person`, `WebSite`, `ItemList`) in `index.html`
+  - AI/search crawler friendly [`public/robots.txt`](public/robots.txt) and image-aware [`public/sitemap.xml`](public/sitemap.xml)
+  - [`public/llms.txt`](public/llms.txt) and [`public/llms-full.txt`](public/llms-full.txt) following `llmstxt.org`
+  - Static structured API at [`public/portfolio.json`](public/portfolio.json)
+  - MCP discovery manifest at [`public/.well-known/mcp.json`](public/.well-known/mcp.json)
+  - Zero-dependency local stdio MCP server at [`mcp/server.mjs`](mcp/server.mjs)
 
-This repository contains the source code for a modern, responsive, and highly interactive developer portfolio. Built with a focus on seamless user experiences, it features elegant scroll animations, dynamic page transitions, and an accessible semantic UI. It serves as a central hub to showcase recent work, technical projects, and professional background.
-
-## ✨ Key Features
-
-- **Dynamic Animations**: Custom smooth scrolling with Lenis and highly tailored stagger animations using Framer Motion (`motion/react`).
-- **Performance Optimized**: Extensive code splitting and dynamic lazy-loading ensures minimal initial JS payload (blazing fast LCP).
-- **Fully Responsive**: Mobile-first design implementation with Tailwind CSS to ensure a great experience across all screen sizes.
-- **Custom UI Elements**: Magnetic buttons, a customized mouse cursor, and an animated multi-language preloader.
-- **SEO Ready**: Configured with Open Graph meta tags, canonical linking, `robots.txt`, and a `sitemap.xml`.
-
-## 🛠️ Prerequisites
-
-To run and modify this project locally, you will need the following installed:
-- **Node.js** (v18.0 or newer recommended)
-- **npm** (v9.0+), **yarn**, or **bun** (bun.lock is included)
-- Core Frameworks used: React 19, Vite 6, Tailwind CSS v4, and Motion.
-
-## 🚀 Installation
-
-Follow these steps to set up the development environment:
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/ManuthMethnidu/portfolio.git
-   cd portfolio
-   ```
-
-2. **Install the dependencies:**
-   ```bash
-   npm install
-   # or using bun
-   bun install
-   ```
-
-## 🔐 Environment Variables
-
-This project uses environment variables to keep sensitive data (like database connections or external API keys) secure. 
-
-1. Copy the provided template to create your local environment file:
-   ```bash
-   cp .env.example .env
-   ```
-2. Open `.env` and configure your specific API keys or database strings.
-*(Note: Never commit your `.env` file to version control. The `.gitignore` is already configured to prevent this).*
-
-## 💻 Usage
-
-To start the local development server:
+## Development
 
 ```bash
-npm run dev
-# or
-bun run dev
+npm install
+npm run dev       # http://localhost:3000
+npm run lint      # TypeScript check
+npm run build     # Production build to dist/
+npm run preview   # Preview dist/
 ```
 
-The application will be running at `http://localhost:3000`. 
+## Running the MCP Server
 
-To build for production:
+Start the zero-dependency stdio MCP server exposing `get_profile`, `list_projects`, `get_project`, and `search_projects` plus `portfolio://profile`, `portfolio://projects`, and `portfolio://llms`:
 
 ```bash
-npm run build
+npm run mcp
 ```
 
-You can preview the compiled production build locally using:
+Example MCP client configuration:
 
-```bash
-npm run preview
+```json
+{
+  "mcpServers": {
+    "manuth-portfolio": {
+      "command": "node",
+      "args": ["/absolute/path/to/Portfolio/mcp/server.mjs"]
+    }
+  }
+}
 ```

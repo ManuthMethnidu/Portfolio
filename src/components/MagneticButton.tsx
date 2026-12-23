@@ -1,18 +1,30 @@
-import { motion } from 'motion/react';
+import { motion, useReducedMotion } from 'motion/react';
 import React, { useRef, useState } from 'react';
 
-export default function MagneticButton({ children, className, onClick }: { children: React.ReactNode, className?: string, onClick?: () => void }) {
+interface MagneticButtonProps {
+  children: React.ReactNode;
+  className?: string;
+  onClick?: () => void;
+  strength?: number;
+}
+
+export default function MagneticButton({
+  children,
+  className,
+  onClick,
+  strength = 0.2,
+}: MagneticButtonProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [position, setPosition] = useState({ x: 0, y: 0 });
+  const prefersReducedMotion = useReducedMotion();
 
-  const handleMouse = (e: React.MouseEvent) => {
+  const handleMouse = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (prefersReducedMotion || !ref.current) return;
     const { clientX, clientY } = e;
-    if (ref.current) {
-      const { height, width, left, top } = ref.current.getBoundingClientRect();
-      const middleX = clientX - (left + width / 2);
-      const middleY = clientY - (top + height / 2);
-      setPosition({ x: middleX * 0.2, y: middleY * 0.2 });
-    }
+    const { height, width, left, top } = ref.current.getBoundingClientRect();
+    const middleX = clientX - (left + width / 2);
+    const middleY = clientY - (top + height / 2);
+    setPosition({ x: middleX * strength, y: middleY * strength });
   };
 
   const reset = () => {
@@ -24,9 +36,10 @@ export default function MagneticButton({ children, className, onClick }: { child
       ref={ref}
       onMouseMove={handleMouse}
       onMouseLeave={reset}
-      animate={{ x: position.x, y: position.y }}
-      transition={{ type: "spring", stiffness: 150, damping: 15, mass: 0.1 }}
-      className={`cursor-pointer ${className || ''}`}
+      animate={prefersReducedMotion ? undefined : { x: position.x, y: position.y }}
+      whileTap={prefersReducedMotion ? undefined : { scale: 0.96 }}
+      transition={{ type: 'spring', duration: 0.35, bounce: 0 }}
+      className={className}
       onClick={onClick}
     >
       {children}

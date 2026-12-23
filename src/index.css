@@ -1,139 +1,177 @@
 @import "tailwindcss";
 
-/* Hide scrollbar for Chrome, Safari and Opera */
+:root {
+  color-scheme: dark;
+  --surface-dark: #1c1d20;
+  --surface-light: #ffffff;
+  --accent-cobalt: #455ce9;
+}
+
+html {
+  background-color: #1c1d20;
+  scroll-behavior: auto;
+}
+
+/* Subtle accessible scrollbar */
 ::-webkit-scrollbar {
-  display: none;
+  width: 6px;
+  height: 6px;
 }
 
-/* Hide scrollbar for IE, Edge and Firefox */
-* {
-  -ms-overflow-style: none;  /* IE and Edge */
-  scrollbar-width: none;  /* Firefox */
+::-webkit-scrollbar-track {
+  background: transparent;
 }
 
-@keyframes marquee {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+::-webkit-scrollbar-thumb {
+  background: rgba(140, 140, 148, 0.35);
+  border-radius: 9999px;
 }
 
-.animate-marquee {
-  animation: marquee 15s linear infinite;
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(140, 140, 148, 0.6);
+}
+
+/* Skip link for keyboard navigation */
+.skip-link {
+  position: fixed;
+  top: -100%;
+  left: 1rem;
+  z-index: 200;
+  padding: 0.75rem 1.25rem;
+  border-radius: 9999px;
+  background-color: #455ce9;
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: top 150ms ease-out;
+}
+
+.skip-link:focus {
+  top: 1rem;
 }
 
 /* Globe Animations */
 @keyframes digitalball {
-   0%   {background: #455CE9;}
-   50%   {background: #ff4444;}
-   100% {background: #455CE9;}
+  0% { background: #455ce9; }
+  50% { background: #ff4444; }
+  100% { background: #455ce9; }
 }
 
 .digital-ball {
-   width: 65.95px;
-   height: 65.95px;
-   border-radius: 50%;
-   position: absolute;
-   left: 191.71px;
-   top: 48px;
-   transform: translate(-50%, -50%);
-   overflow: hidden;
-   background: #455CE9;
+  width: 65.95px;
+  height: 65.95px;
+  border-radius: 50%;
+  position: absolute;
+  left: 191.71px;
+  top: 48px;
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+  background: #455ce9;
 }
 
 @media (min-width: 768px) {
-   .digital-ball {
-      width: 82.45px;
-      height: 82.45px;
-      left: 239.63px;
-      top: 60px;
-   }
+  .digital-ball {
+    width: 82.45px;
+    height: 82.45px;
+    left: 239.63px;
+    top: 60px;
+  }
 }
 
 .digital-ball .overlay {
-   opacity: 0;
-   transition: opacity 1s ease-in-out;
-   animation: digitalball 6s ease-in-out infinite;
-   position: absolute;
-   inset: 0;
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+  animation: digitalball 6s ease-in-out infinite;
+  position: absolute;
+  inset: 0;
 }
 
 .digital-ball:hover .overlay {
-   opacity: 1;
+  opacity: 1;
 }
 
 .globe {
-   position: absolute;
-   top: 50%;
-   left: 50%;
-   width: 100%;
-   height: 100%;
-   transform: translate(-50%, -50%);
-   border-radius: 50%;
-   overflow: hidden;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  overflow: hidden;
 }
 
 @keyframes globe {
-   0%   {transform: translate(-50%, -50%) rotate(15deg); }
-   50%   {transform: translate(-50%, -50%) rotate(-15deg);}
-   100% {transform: translate(-50%, -50%) rotate(15deg);}
+  0% { transform: translate(-50%, -50%) rotate(15deg); }
+  50% { transform: translate(-50%, -50%) rotate(-15deg); }
+  100% { transform: translate(-50%, -50%) rotate(15deg); }
 }
 
 .globe-wrap {
-   top: 50%;
-   left: 50%;
-   width: 100%;
-   height: 100%;
-   position: absolute;
-   display: block;
-   border-radius: 50%;
-   transform: translate(-50%, -50%) rotate(30deg);
-   animation: globe 5.4s cubic-bezier(0.35, 0, 0.65, 1) infinite;
-   overflow: hidden;
-   box-shadow: inset 0px 0px 0px .125em #fff;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) rotate(30deg);
+  animation: globe 5.4s cubic-bezier(0.35, 0, 0.65, 1) infinite;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 0.125em #fff;
 }
 
 .globe .circle {
-   position: absolute;
-   top: 50%;
-   left: 50%;
-   width: 100%;
-   height: 100%;
-   transform: translate(-50%, -50%);
-   border-radius: 50%;
-   box-shadow: inset .1em 0px 0px .08em #fff;
-   animation: circle1 2.7s linear infinite;
-   font-size: .75em;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  box-shadow: inset 0.1em 0 0 0.08em #fff;
+  animation: circle1 2.7s linear infinite;
+  font-size: 0.75em;
 }
 
 @keyframes circle1 {
-   0%   {border-radius: 50%; box-shadow: inset .1em 0px 0px .08em #fff; width: 100%; }
-   49%  {border-radius: 50%; box-shadow: inset .1em 0px 0px .08em #fff; background: transparent;}
-   50%  {border-radius: 0%; width: .175em; background: #fff;}
-   51%  {border-radius: 50%; box-shadow: inset -.1em 0px 0px .08em #fff; background: transparent;}
-   100% {border-radius: 50%; box-shadow: inset -.1em 0px 0px .08em #fff; width: 100%;}
+  0% { border-radius: 50%; box-shadow: inset 0.1em 0 0 0.08em #fff; width: 100%; }
+  49% { border-radius: 50%; box-shadow: inset 0.1em 0 0 0.08em #fff; background: transparent; }
+  50% { border-radius: 0%; width: 0.175em; background: #fff; }
+  51% { border-radius: 50%; box-shadow: inset -0.1em 0 0 0.08em #fff; background: transparent; }
+  100% { border-radius: 50%; box-shadow: inset -0.1em 0 0 0.08em #fff; width: 100%; }
 }
 
 .globe .circle:nth-child(1) { animation-delay: -1.8s; }
-.globe .circle:nth-child(2) { animation-delay: -.9s; }
+.globe .circle:nth-child(2) { animation-delay: -0.9s; }
 
 .globe .circle-hor {
-   position: absolute;
-   top: 50%;
-   left: 50%;
-   width: 150%;
-   transform: translate(-50%, -50%);
-   border-radius: 50%;
-   height: 55%;
-   box-shadow: inset 0px 0px 0px .15em #fff;
-   font-size: .75em;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 150%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  height: 55%;
+  box-shadow: inset 0 0 0 0.15em #fff;
+  font-size: 0.75em;
 }
 
 .globe .circle-hor-middle {
-   position: absolute;
-   top: 50%;
-   left: 50%;
-   width: 150%;
-   transform: translate(-50%, -50%);
-   height: .15em;
-   background: #fff;
-   font-size: .75em;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 150%;
+  transform: translate(-50%, -50%);
+  height: 0.15em;
+  background: #fff;
+  font-size: 0.75em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .globe-wrap,
+  .globe .circle,
+  .digital-ball .overlay {
+    animation: none !important;
+  }
 }

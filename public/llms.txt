@@ -1,0 +1,30 @@
+# Manuth Methnidu
+
+> Student and full-stack developer in Sri Lanka building local-first apps, interactive EdTech tools, and modern web platforms.
+
+Official website: https://methnidu.dpdns.org/
+GitHub: https://github.com/ManuthMethnidu
+LinkedIn: https://www.linkedin.com/in/manuthmethnidu
+Email: methnidumanuth@gmail.com
+
+## Selected Projects
+
+- [OpenWalley](https://openwalley.mteck.tech/): Local-first personal finance app for web, Android, and iOS with offline ledger tracking, CSV import, and optional cross-device sync. Source: https://github.com/ManuthMethnidu/OpenWalley
+- [Echoes](https://echoes.mteck.tech/): Clean, ad-free open-source music streaming player with 32-band Web Audio DSP, AutoEQ, lyrics, and real-time cross-device sync. Source: https://github.com/ManuthMethnidu/Echoes
+- [Verity](https://verity.akainplayz.site/dashboard): Privacy-first, offline-resilient classroom face-recognition attendance system using 3-angle enrollment and WebGL tensor matching. Source: https://github.com/ManuthMethnidu/Verity
+- [DFD Master](https://dfd.methnidu.dpdns.org/): Interactive Context Diagram, Level 1, and Level 2 Data Flow Diagram simulator with dynamic scoring for the Sri Lankan A/L ICT syllabus. Source: https://github.com/ManuthMethnidu/DFD-Master
+- [A/L ICT MCQ Platform](https://waitlist.methnidu.dpdns.org/): Fast, ad-free MCQ practice waitlist for Sri Lankan G.C.E. A/L ICT students with a 20s interactive prototype preview and Google verification.
+- [Nexa E-Sports](https://n3xa.netlify.app/): Competitive gaming platform for Sri Lankan esports players to join tournaments, build teams, and climb leaderboards.
+- [Maths Carnival](https://maths.methnidu.dpdns.org/): Interactive carnival-themed mathematics web experience designed to make problem-solving engaging in the browser.
+- [Personal Portfolio](https://methnidu.dpdns.org/): Editorial React 19, Vite, Motion, and Lenis developer portfolio with structured SEO data, llms.txt, and MCP support. Source: https://github.com/ManuthMethnidu/Portfolio
+
+## Worked On
+
+- [Echora](https://echora.mteck.tech/): Next-generation cinema, series, anime, manga reader, live sports, and radio streaming web interface built with React, Tailwind CSS, and HLS.js. Source: https://github.com/ManuthMethnidu/Echora
+
+## Machine-Readable Endpoints
+
+- [Full LLM Context](https://methnidu.dpdns.org/llms-full.txt): Detailed project descriptions, tech stacks, and capabilities.
+- [Portfolio JSON API](https://methnidu.dpdns.org/portfolio.json): Structured JSON representation of profile, socials, and projects.
+- [MCP Discovery Manifest](https://methnidu.dpdns.org/.well-known/mcp.json): Model Context Protocol server metadata and local stdio setup instructions.
+- [Sitemap](https://methnidu.dpdns.org/sitemap.xml): Canonical XML sitemap for search engines.
